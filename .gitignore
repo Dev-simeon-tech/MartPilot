@@ -1,0 +1,10 @@
+# .gitignore
+node_modules/
+.env
+dist/
+build/
+.DS_Store
+apps/server/src/db.js
+apps/server/prisma/dev.db
+apps/server/prisma/seed.js
+AGENTS.md

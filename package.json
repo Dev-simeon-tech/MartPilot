@@ -1,0 +1,22 @@
+{
+  "name": "martpilot",
+  "private": "true",
+  "workspaces": [
+    "apps/web",
+    "apps/api",
+    "apps/mobile",
+    "packages/constants",
+    "packages/schemas",
+    "packages/types"
+  ],
+  "scripts": {
+    "build:packages": "npm run build --workspace=packages/constants && npm run build --workspace=packages/schemas && npm run build --workspace=packages/types",
+    "mobile": "npm run dev --workspace=apps/mobile",
+    "web": "npm run dev --workspace=apps/web",
+    "api": "npm run dev --workspace=apps/api"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
